@@ -7,9 +7,13 @@
 
 **Plan an animated short on a canvas, then cut it together in your browser.** Link characters and props to shots, edit the script across episodes and arrange clips on the timeline. You can re-edit the included short *The Letter Run* without an account, API key or model.
 
-[![The Letter Run canvas showing linked character sheets, a seaplane, three shots and a rough cut](docs/canvas-en.jpg)](https://catacreate.com/#/demo-canvas)
+**[▶ Watch the Cata Create trailer · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
+
+[![Watch the 30-second trailer. A mechanical swallow carries a letter alongside an orange seaplane.](docs/cata-create-trailer.webp)](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)
 
 ## Make your first cut
+
+[![The Letter Run canvas showing linked character sheets, a seaplane, three shots and a rough cut](docs/canvas-en.jpg)](https://catacreate.com/#/demo-canvas)
 
 Select **EN** on the home screen. Open **Demo canvas**, select shot 03 and inspect its reference cards. In the editing view, move a clip or trim its out point. Play across the cut and listen for the propeller. Export a `.cata` backup to keep editing later. Compatible browsers can also render 720p video. The [production notes](studio/examples/letter-run/README.md) link to the original artwork, prompts, ten shots and sound design.
 

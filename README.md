@@ -7,9 +7,13 @@
 
 **把剧本、角色、分镜和试剪放在同一张画布上。** Cata Create Web 是一间在浏览器里运行的动画工作室。打开《雾岛来信》，把机械燕子、飞行员和水上飞机连到同一个镜头，改一段运镜，再试剪自己的版本。整个过程无需注册，也不用配置模型。
 
-[![《雾岛来信》的创作画布，角色和道具连到分镜，再送入试剪](docs/canvas.jpg)](https://catacreate.com/#/demo-canvas)
+**[▶ 观看 Cata Create 宣传片《让一封信飞过海》 · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
+
+[![点击观看 30 秒宣传片《让一封信飞过海》。机械燕子带着信，与橙色水上飞机并肩飞行。](docs/cata-create-trailer.webp)](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)
 
 ## 先试一个镜头
+
+[![《雾岛来信》的创作画布，角色和道具连到分镜，再送入试剪](docs/canvas.jpg)](https://catacreate.com/#/demo-canvas)
 
 1. 打开[在线样片画布](https://catacreate.com/#/demo-canvas)，或在本地版首页点「样片画布」。选择第三镜「并肩飞行」，查看关联参考图和动作描述。
 2. 点「试剪」，拖动镜头调整顺序，缩短一个片段的出点，按播放键听听螺旋桨的声音能不能接上。
