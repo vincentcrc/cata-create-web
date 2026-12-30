@@ -7,7 +7,7 @@
 
 **把剧本、角色、分镜和试剪放在同一张画布上。** Cata Create Web 是一间在浏览器里运行的动画工作室。打开《雾岛来信》，把机械燕子、飞行员和水上飞机连到同一个镜头，改一段运镜，再试剪自己的版本。整个过程无需注册，也不用配置模型。
 
-**[▶ 观看 Cata Create 宣传片《让一封信飞过海》 · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
+**[▶ 观看宣传片 · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
 
 [![点击观看 30 秒宣传片《让一封信飞过海》。机械燕子带着信，与橙色水上飞机并肩飞行。](docs/cata-create-trailer.webp)](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)
 

@@ -7,7 +7,7 @@
 
 **Plan an animated short on a canvas, then cut it together in your browser.** Link characters and props to shots, edit the script across episodes and arrange clips on the timeline. You can re-edit the included short *The Letter Run* without an account, API key or model.
 
-**[▶ Watch the Cata Create trailer · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
+**[▶ Watch the trailer · 00:30](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)**
 
 [![Watch the 30-second trailer. A mechanical swallow carries a letter alongside an orange seaplane.](docs/cata-create-trailer.webp)](https://catalystworkslab.com/assets/media/cata-create-trailer.mp4)
 
