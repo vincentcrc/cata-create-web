@@ -1,0 +1,10 @@
+[build]
+  command = "npm --prefix newsroom ci --no-audit --no-fund && npm --prefix web ci --no-audit --no-fund && npm --prefix web run build"
+  publish = "web/dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "newsroom/functions"
+  node_bundler = "esbuild"

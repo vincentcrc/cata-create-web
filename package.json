@@ -1,0 +1,15 @@
+{
+  "name": "cata-create-web-community",
+  "version": "1.2.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Browser-based animation studio with storyboards, an editable short film and local project storage",
+  "scripts": {
+    "setup": "npm --prefix web ci --no-audit --no-fund && npm --prefix newsroom ci --no-audit --no-fund",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "preview": "npm --prefix web run preview",
+    "test": "node --test web/scripts/*.test.mjs && npm --prefix newsroom test && npm --prefix web test"
+  },
+  "engines": { "node": ">=24" }
+}

@@ -1,0 +1,19 @@
+Cata Create Web · 本地体验包 / Local preview
+
+1. 完整解压。需要 Python 3.9+ 和近期版本的浏览器。无需 Node.js、账号或模型密钥。
+2. 在这个文件夹里打开终端。macOS / Linux 执行 python3 start.py，Windows 执行 py -3 start.py。
+3. 浏览器会打开 http://127.0.0.1:4640/ 。点开《雾岛来信》样片画布，任选一个镜头，进入试剪。
+4. 作品保存在该浏览器中。清理站点数据或换设备前，请先导出 .cata 备份。结束时在终端按 Ctrl+C。
+5. 可选的生成与 Agent 功能需要你自己的服务。提交前核对要发送的素材、目标服务与费用。
+
+1. Extract everything. Use Python 3.9+ and a modern browser. No Node.js, sign-in or API key is required.
+2. In the extracted folder run python3 start.py on macOS/Linux or py -3 start.py on Windows.
+3. Open http://127.0.0.1:4640/ and try the editable sample canvas for The Letter Run.
+4. Export a .cata backup before clearing site data or switching devices. Press Ctrl+C to stop the preview.
+5. Model connections and agent pairing are optional. Review outgoing content and charges before submitting.
+
+Code and documentation / 代码和文档
+https://github.com/vincentcrc/cata-create-web
+
+License / 许可证
+LICENSE, docs/BRAND.md and site/notices.txt

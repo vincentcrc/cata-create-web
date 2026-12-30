@@ -1,0 +1,33 @@
+{
+  "name": "cata-create-web",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run assets && vite --host 127.0.0.1",
+    "assets": "node scripts/bundle.mjs",
+    "build": "tsc --noEmit && npm run assets && vite build && node scripts/audit.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@xyflow/react": "12.12.1",
+    "fflate": "^0.8.2",
+    "lucide-react": "^1.96.0",
+    "mediabunny": "1.66.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

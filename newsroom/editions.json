@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-29T20:14:00.000Z",
+  "items": [
+    {
+      "type": "release",
+      "platform": "MAGI",
+      "title": "MAGI-2.5 登陆 Higgsfield",
+      "titleEn": "MAGI-2.5 lands on Higgsfield",
+      "summary": "首发版本最多可用 70 份参考素材，重点改善连续动作、表演和环境声。",
+      "summaryEn": "The new video model supports up to 70 references, with finer control over motion, performance and audio.",
+      "url": "https://x.com/magiai_hq/status/2137963548823478397",
+      "publishedAt": "2026-12-29T17:26:46.138Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Sand.ai",
+      "title": "MAGI-2 基础模型开源",
+      "titleEn": "MAGI-2 base model goes open source",
+      "summary": "可用文字、参考素材或首帧生成视频。原帖附有模型权重和代码入口。",
+      "summaryEn": "Create from text, references or a starting frame. The post links to weights and code.",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "publishedAt": "2026-12-28T16:00:12.277Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Moonshot AI",
+      "title": "Kimi K3.2 Flash 开放 API",
+      "titleEn": "Kimi K3.2 Flash joins the API",
+      "summary": "支持百万词元上下文，可直接读图和视频，适合长剧本与素材分析。",
+      "summaryEn": "The million-token context window accepts images and video alongside long scripts.",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "publishedAt": "2026-12-28T16:03:20.504Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Higgsfield",
+      "title": "Genkai 把实拍变成动画",
+      "titleEn": "Genkai turns footage into anime",
+      "summary": "从已有视频出发，替换角色、地点和镜头角度。部分地区新用户可试用。",
+      "summaryEn": "Restyle video using your own cast, settings and camera angles. Trials vary by region.",
+      "url": "https://x.com/higgsfield/status/2137297035049189542",
+      "publishedAt": "2026-12-27T21:18:16.871Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Z.ai",
+      "title": "GLM-5.4 开放模型权重",
+      "titleEn": "GLM-5.4 opens its weights",
+      "summary": "支持通过 vLLM、SGLang 等框架部署，可用于搭建自己的文字工作流。",
+      "summaryEn": "Run the open-weight model with vLLM, SGLang or other supported frameworks.",
+      "url": "https://x.com/Zai_org/status/2135764857261838341",
+      "publishedAt": "2026-12-23T15:49:57.220Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Dreamina",
+      "title": "Seedance 2.6 全球上线",
+      "titleEn": "Seedance 2.6 rolls out globally",
+      "summary": "支持多模态参考、视频编辑和续拍，改善高速动作与镜头光影。",
+      "summaryEn": "Use mixed references, edit clips and extend scenes with improved fast motion and lighting.",
+      "url": "https://x.com/dreamina_ai/status/2133910285727756380",
+      "publishedAt": "2026-12-18T13:00:32.910Z",
+      "expiresAt": null
+    },
+    {
+      "type": "release",
+      "platform": "Kling AI",
+      "title": "可灵 4.5 预览版开放",
+      "titleEn": "Kling 4.5 Preview opens globally",
+      "summary": "网页版和桌面端已开放，可通过 MCP、命令行和插件接入创作工具。",
+      "summaryEn": "Available on web and desktop, with MCP, command-line and plugin integrations.",
+      "url": "https://x.com/Kling_ai/status/2133128956073120079",
+      "publishedAt": "2026-12-16T09:15:49.404Z",
+      "expiresAt": null
+    },
+    {
+      "type": "deal",
+      "platform": "YouArt",
+      "title": "YouArt 年末订阅优惠",
+      "titleEn": "YouArt extends its year-end sale",
+      "summary": "原帖列出减免 81% 的活动，以及 Seedance 2.6 与可灵 4.5 限时不限量。适用套餐以结算页为准。",
+      "summaryEn": "The offer cites 81% off and temporary unlimited access to Seedance 2.6 and Kling 4.5. Check plan eligibility.",
+      "url": "https://x.com/YouArtStudio/status/2136644468514107564",
+      "publishedAt": "2026-12-26T02:05:12.885Z",
+      "expiresAt": "2026-12-31T16:00:00Z"
+    },
+    {
+      "type": "deal",
+      "platform": "Higgsfield API",
+      "title": "视频 API 最高减免 55%",
+      "titleEn": "Up to 55% off video APIs",
+      "summary": "其中 Seedance 2.6 和可灵 4.5 预览版减免 30%。仅适用于 API。",
+      "summaryEn": "Seedance 2.6 and Kling 4.5 Preview are 30% off. API usage only.",
+      "url": "https://x.com/higgsfield_ai/status/2136135141387087984",
+      "publishedAt": "2026-12-24T16:21:19.835Z",
+      "expiresAt": "2026-12-31T16:00:00Z"
+    },
+    {
+      "type": "deal",
+      "platform": "Vidu",
+      "title": "Vidu 年付与积分包优惠",
+      "titleEn": "Vidu discounts plans and credits",
+      "summary": "年付套餐减免 42%，积分包减免 40%。原帖未写明结束时间，请先核对结算页。",
+      "summaryEn": "The post lists 42% off annual plans and 40% off credit packs. No end date given. Check at checkout.",
+      "url": "https://x.com/ViduAI_official/status/2137926630811267181",
+      "publishedAt": "2026-12-29T15:00:04.198Z",
+      "expiresAt": null
+    },
+    {
+      "type": "deal",
+      "platform": "invideo",
+      "title": "年付套餐最高减免 75%",
+      "titleEn": "Up to 75% off annual plans",
+      "summary": "invideo 的年末活动面向年付用户。平台未列出各档折扣，请查看适用套餐。",
+      "summaryEn": "The offer covers annual plans. The discount varies by tier.",
+      "url": "https://x.com/invideoOfficial/status/2136144884247785750",
+      "publishedAt": "2026-12-24T17:00:02.714Z",
+      "expiresAt": "2026-12-31T16:00:00Z"
+    },
+    {
+      "type": "deal",
+      "platform": "OpenRouter",
+      "title": "Mistral 5 两款模型限时半价",
+      "titleEn": "Two Mistral 5 models at half price",
+      "summary": "通过 OpenRouter 调用 Flash 或 Nano，可享限时半价。",
+      "summaryEn": "OpenRouter offers a limited-time 50% discount on Mistral 5 Flash and Nano.",
+      "url": "https://x.com/OpenRouter/status/2136237446836998519",
+      "publishedAt": "2026-12-24T23:07:51.355Z",
+      "expiresAt": "2026-12-31T16:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+/* Preserve the platform picker and keyboard semantics. Give the indicator its own click area. */
+:root {
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2357675e' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  --select-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23076346' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 10.25 4.5-4.5 4.5 4.5'/%3E%3C/svg%3E");
+  --field-halo: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+:root[data-theme='dark'] {
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23c2cfc7' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  --select-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23baf08c' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 10.25 4.5-4.5 4.5 4.5'/%3E%3C/svg%3E");
+}
+:is(.table-info, .section-bar, .bin, .soundbar, .flow-index, .role-table, .filterbar, .project-filter) {
+  --chevron-inset: 8px;
+  --chevron-size: 14px;
+  --select-space: 30px;
+}
+@media (max-width: 740px) {
+  .cost-options {
+    --chevron-inset: 9px;
+    --select-space: 33px;
+  }
+}
+@media (forced-colors: none) {
+  :root select:not([multiple]):not([size]) {
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: var(--select-chevron);
+    background-repeat: no-repeat;
+    background-position: right var(--chevron-inset, 12px) center;
+    background-size: var(--chevron-size, 16px) auto;
+    padding-inline-end: var(--select-space, 39px);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  :root select:not([multiple]):not([size]):open {
+    background-image: var(--select-up);
+  }
+}
+:root select:not(:disabled):focus-visible {
+  border-color: var(--accent);
+  box-shadow: var(--field-halo);
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+select:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Capable desktop browsers keep the native select while letting its popup match the panel. */
+@supports (appearance: base-select) {
+  @media (pointer: fine) and (forced-colors: none) {
+    :root .cost-options select:not([multiple]):not([size]),
+    .cost-options select::picker(select) {
+      appearance: base-select;
+    }
+    .cost-options select::picker-icon {
+      display: none;
+    }
+    .cost-options select::picker(select) {
+      margin-block: 6px;
+      padding: 5px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow:
+        0 10px 30px #132d2017,
+        0 2px 6px #132d200a;
+      max-height: min(330px, 48dvh);
+      max-width: calc(100vw - 30px);
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: var(--ghost) transparent;
+    }
+    .cost-options option {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 10px;
+      min-height: 38px;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 470;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .cost-options option::checkmark {
+      order: 1;
+      color: var(--accent);
+    }
+    .cost-options option:hover {
+      background: var(--sub);
+    }
+    .cost-options option:checked {
+      color: var(--accent);
+      background: var(--soft);
+      font-weight: 600;
+    }
+    .cost-options option:focus-visible {
+      outline: 1px solid var(--accent);
+      outline-offset: -1px;
+    }
+  }
+}
